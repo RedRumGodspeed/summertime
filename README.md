@@ -1,3 +1,3 @@
-# Xiaozhi Spider Robot Workshop
+# Xiaozhi Robot Workshop
 
-Course materials for the Xiaozhi Spider Robot workshop.
+Course materials for the Xiaozhi Robot workshop.
